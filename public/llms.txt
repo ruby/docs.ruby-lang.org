@@ -25,7 +25,7 @@
 ## English Documentation (RDoc)
 
 - [Version index](https://docs.ruby-lang.org/en/)
-- [Ruby 4.0 (latest stable)](https://docs.ruby-lang.org/en/4.0/)
+- [Ruby 4.1 (latest stable)](https://docs.ruby-lang.org/en/4.1/)
 - [Ruby master](https://docs.ruby-lang.org/en/master/)
 - [Sitemap](https://docs.ruby-lang.org/en/sitemap.xml)
 
